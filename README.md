@@ -24,6 +24,8 @@ Ai nevoie de un telefon Android. Nu ai nevoie de cont GitHub.
 3. După descărcare, apasă pe fișierul NotLater și apoi pe **Instalează**.
 4. Deschide aplicația. Când telefonul te întreabă dacă permiți notificările, apasă **Permite**.
 
+Dacă linkul spune că fișierul nu este disponibil, încearcă din nou mai târziu. O versiune nouă poate să nu fie încă publicată.
+
 ### Dacă telefonul blochează instalarea
 
 Android poate afișa un mesaj că nu permite instalarea aplicației.
