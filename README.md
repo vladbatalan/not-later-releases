@@ -4,6 +4,7 @@
   <p>Sarcini și mementouri într-un singur loc. Când nu știi de unde să începi, NotLater te ajută să faci primul pas.</p>
   <p><a href="https://github.com/vladbatalan/not-later-releases/releases/latest/download/NotLater.apk"><strong>Descarcă NotLater pentru Android</strong></a></p>
   <p>Nu ai nevoie de cont GitHub pentru descărcare.</p>
+  <p><sub>Sfat: Dacă ai primit linkul pe WhatsApp sau Messenger, deschide-l în <strong>Chrome</strong> (meniu ⋮ → <em>Deschide în Chrome</em>). Dacă nu pornește instalarea, vezi <a href="ghid/depanare/README.md">ghidul de rezolvare</a>.</sub></p>
 </div>
 
 ## Vezi aplicația
